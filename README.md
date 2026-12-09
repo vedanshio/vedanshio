@@ -1,4 +1,3 @@
-
 # 💫 About Me
 
 <div align="center" style="font-size: 17px; line-height: 1.6; font-family: sans-serif;">
@@ -11,7 +10,7 @@
 <code>JavaScript/TypeScript</code> • <code>Web/Web3 Dev</code> • <code>Python</code> • <code>Version Control</code> • <code>Databases</code> • <code>Configs Setup</code> • <code>High Performance Computing</code> • <code>Rust</code> 
   </p>
 
-  <p>📫 <strong>Contact:</strong> <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a></p>
+  <p>📫 <strong>Contact:</strong> <a href="mailto:YOUR_NEW_EMAIL@gmail.com">YOUR_NEW_EMAIL@gmail.com</a></p>
 
 </div>
 
@@ -19,16 +18,14 @@
 ## 🌐 Socials
 <div align="center">
 
-[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=white)](https://mastodon.social/@xion7)  
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/nUTztmC6SG) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xion-wang-8a811b359/) 
-
+[![Mastodon](https://img.shields.io/badge/Mastodon-6364FF?logo=mastodon&logoColor=white)](https://mastodon.social)  
+[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com) 
 
 </div>
 
 # 💻 Tech Stack
 <div align="center">
-
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
@@ -64,46 +61,34 @@
 
 </div>
 
-# GitHub Stats
+# 📊 GitHub Stats
 
-<!-- <div align="center">
+<div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=@itsxwang&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=@itsxwang&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=@itsxwang&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://vercel.app" alt="GitHub Stats" />
+<br/>
+<img src="https://demolab.com" alt="GitHub Streak" />
+<br/>
+<img src="https://vercel.app" alt="Top Languages" />
 
-</div> -->
-
-
-
- <div align="center">
- 
- <a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=level&theme=tokyonight&fontFamily=Montserrat&preferLogin=false&Border=1B182800">
-    <img  alt="itsxwang's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/itsxwang?cardType=level&theme=tokyonight&fontFamily=Montserrat&preferLogin=false&Border=1B182800" />
-  </a> 
-
-  </div>
-
-
+</div>
 
 ## 🏆 GitHub Trophies
 <div align="center">
 
-![](https://github-trophies.vercel.app/?username=itsxwang&theme=gruvbox&no-frame=false&no-bg=true&margin-w=4)
+![](https://vercel.app)
 
 </div>
 
-
-
 <div align="center">
 
-[![](https://visitcount.itsvg.in/api?id=itsxwang&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://itsvg.in)](https://visitcount.itsvg.in)
 
 </div>
 
 ## 💰 You can help me by Donating
 <div align="center">
   
-[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/xwang)
+[![Ko-Fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com)
 
 </div>
