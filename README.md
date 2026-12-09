@@ -10,7 +10,7 @@
 <code>JavaScript/TypeScript</code> • <code>Web/Web3 Dev</code> • <code>Python</code> • <code>Version Control</code> • <code>Databases</code> • <code>Configs Setup</code> • <code>High Performance Computing</code> • <code>Rust</code> 
  </p>
 
- <p>📫 <strong>Contact:</strong> <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a></p>
+ <p>📫 <strong>Contact:</strong> <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a></p>
 
 </div>
 
