@@ -19,8 +19,8 @@
 <div align="center">
 
 [![Mastodon](https://shields.io)](https://mastodon.social) 
-[![Discord](https://shields.io)](https://discord.gg) 
-[![LinkedIn](https://shields.io)](https://linkedin.com) 
+[![Discord](https://shields.io)](https://discord.gg/nUTztmC6SG) 
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/vedansh-8a811b359/) 
 
 </div>
 
