@@ -2,12 +2,12 @@
 
 <div align="center" style="font-size: 17px; line-height: 1.6; font-family: sans-serif;">
 
- <p>🌱 <strong>Web, Web3</strong> & <strong>DevOps</strong></p>
+ <p>🌱 <strong>IT, Operations</strong> & <strong>Web Executive</strong></p>
 
  <p>👨💻 <strong>All of my projects</strong> are available right here on my GitHub</p>
 
- <p>💬 <strong>Got software work?</strong> I can help with <br>
-<code>JavaScript/TypeScript</code> • <code>Web/Web3 Dev</code> • <code>Python</code> • <code>Version Control</code> • <code>Databases</code> • <code>Configs Setup</code> • <code>High Performance Computing</code> • <code>Rust</code> 
+ <!-- <p>💬 <strong>Got software work?</strong> I can help with <br> -->
+<code>JavaScript/TypeScript</code> • <code>Web/Web3 Dev</code> • <code>Python</code> • <code>Version Control</code> • <code>Databases</code> • <code>Configs Setup</code> 
  </p>
 
  <p>📫 <strong>Contact:</strong> <a href="mailto:vedansh.desk@gmail.com">vedansh.desk@gmail.com</a></p>
@@ -35,7 +35,6 @@
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) 
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
@@ -51,25 +50,22 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) 
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) 
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) 
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) 
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) 
-![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) 
 ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 </div>
 
 
-
+<!--
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=vedanshio&label=Profile+views&color=0e75b6&style=flat)
+ ![](https://komarev.com/ghpvc/?username=vedanshio&label=Profile+views&color=0e75b6&style=flat) 
 
 </div>
+-->
 
 ## 💰 You can help me by Donating
 <div align="center">
