@@ -65,40 +65,9 @@
 
 
 
-<!-- <div align="center">
-
-# GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=@itsxwang&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=@itsxwang&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=@itsxwang&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-</div> -->
-
-<!--
-
- <div align="center">
- 
- <a href="https://awesome-github-stats.azurewebsites.net/index.html??cardType=level&theme=tokyonight&fontFamily=Montserrat&preferLogin=false&Border=1B182800">
- <img alt="itsxwang's GitHub Stats" src="https://awesome-github-stats.azurewebsites.net/user-stats/itsxwang?cardType=level&theme=tokyonight&fontFamily=Montserrat&preferLogin=false&Border=1B182800" />
- </a> 
-
- </div>
-
-
-
-## 🏆 GitHub Trophies
 <div align="center">
 
-![](https://github-trophies.vercel.app/?username=itsxwang&theme=gruvbox&no-frame=false&no-bg=true&margin-w=4)
-
-</div>
-
- -->
-
-<div align="center">
-
-[![](https://visitcount.itsvg.in/api?id=itsxwang&icon=0&color=0)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=vedanshio&label=Profile+views&color=0e75b6&style=flat)
 
 </div>
 
